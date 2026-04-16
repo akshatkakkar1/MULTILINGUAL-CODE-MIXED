@@ -1,0 +1,36 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Data files
+data/raw/*
+data/processed/*
+*.csv
+*.xlsx
+
+# Model checkpoints
+results/checkpoints/*
+*.pkl
+*.pth
+*.h5
+
+# Notebooks
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+venv/
+env/
+
+# OS
+.DS_Store
+*.log
+
